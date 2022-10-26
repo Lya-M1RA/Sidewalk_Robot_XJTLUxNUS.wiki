@@ -23,4 +23,4 @@
 - 调试与维护
     - [安全警告 & 注意事项]()
     - [本地调试]()
-    - [远程调试](https://github.com/Lya-M1RA/Sidewalk_Robot_XJTLUxNUS/wiki/Remote-Debugging---Chinese)
+    - [远程调试](https://github.com/Lya-M1RA/Sidewalk_Robot_XJTLUxNUS/wiki/Remote-Debugging-%5BChinese%5D)
