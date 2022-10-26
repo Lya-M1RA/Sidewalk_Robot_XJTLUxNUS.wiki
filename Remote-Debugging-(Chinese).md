@@ -40,18 +40,12 @@
 > 客户端在大部分网络环境下可以直接连接，但在如中国移动提供的家庭宽带等部分网络环境下同样不可用。客户端默认不使用代理，需要手动修改配置文件进行设置，请见 [Configure App-Level HTTP Proxy](https://support.parsec.app/hc/en-us/articles/5805484240269-Configure-App-Level-HTTP-Proxy)。
 
 您需要自行注册一个Parsec账号并且通过邮箱激活账号。在注册完成后点击客户端/网页左侧的 `Friends` 图标，点击 `Add Friend` ，输入 `Mochi#11104763` 并确认以发送好友申请。  
-
-<img width="1072" alt="Screen Shot 2022-10-25 at 19 21 50" src="https://user-images.githubusercontent.com/36181581/197946379-94952130-0b3a-4e3c-8ee5-4235abf217d3.png">
-
-<img width="1072" alt="Screen Shot 2022-10-26 at 13 56 37" src="https://user-images.githubusercontent.com/36181581/197946424-22ddcf70-5cf0-4663-ab0e-5ca81b403874.png">
-
+<img width="1072" alt="Screen Shot 2022-10-25 at 19 21 50" src="https://user-images.githubusercontent.com/36181581/197946379-94952130-0b3a-4e3c-8ee5-4235abf217d3.png">  
+<img width="1072" alt="Screen Shot 2022-10-26 at 13 56 37" src="https://user-images.githubusercontent.com/36181581/197946424-22ddcf70-5cf0-4663-ab0e-5ca81b403874.png">  
 随后在实验室的PC上打开Parsec客户端，点击 `Friends` 图标，点击 `View Friend Requests` 并通过您刚才发送的申请。至此您应当在自己的计算机上看见一个名为 `EB375-LAB` 的远程主机。  
-
-<img width="1072" alt="Screen Shot 2022-10-26 at 13 59 56" src="https://user-images.githubusercontent.com/36181581/197946825-63259557-93cc-4879-bdb5-1dc470a71891.png">
-
-最后您需要在实验室的PC上点击 `Friends` 图标，选择您的账号并在弹出的窗口中勾选所有选项以获得随时对实验室的PC的远程控制能力。
-
-<img width="1072" alt="Screen Shot 2022-10-26 at 14 00 09" src="https://user-images.githubusercontent.com/36181581/197946857-9b2742da-54e1-44ed-95f0-8df3e92469fe.png">
+<img width="1072" alt="Screen Shot 2022-10-26 at 13 59 56" src="https://user-images.githubusercontent.com/36181581/197946825-63259557-93cc-4879-bdb5-1dc470a71891.png">  
+最后您需要在实验室的PC上点击 `Friends` 图标，选择您的账号并在弹出的窗口中勾选所有选项以获得随时对实验室的PC的远程控制能力。  
+<img width="1072" alt="Screen Shot 2022-10-26 at 14 00 09" src="https://user-images.githubusercontent.com/36181581/197946857-9b2742da-54e1-44ed-95f0-8df3e92469fe.png">  
 
 <br>
 <br>
